@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = "YOUR_DOCKERHUB_USERNAME/enterprise-devops-app"
+        IMAGE_NAME = "seethasuresh/enterprise-devops-app"
         IMAGE_TAG = "${BUILD_NUMBER}"
     }
 
@@ -36,7 +36,7 @@ pipeline {
             steps {
 
                 withCredentials([usernamePassword(
-                    credentialsId: 'dockerhub-creds',
+                    credentialsId: 'Docker-hub',
                     usernameVariable: 'DOCKER_USER',
                     passwordVariable: 'DOCKER_PASS'
                 )]) {
