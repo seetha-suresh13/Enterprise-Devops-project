@@ -27,7 +27,7 @@ spec:
 
         image: seethasuresh/enterprise-devops-app
 
-        imagePullPolicy: Always
+        imagePullPolicy: IfNotPresent
 
         ports:
         - containerPort: 3000
